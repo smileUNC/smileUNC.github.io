@@ -65,13 +65,6 @@ export const currentMembers = [
     photo: "images/team/yuzhe.jpg",
   },
   {
-    name: "Mosha (Andy) Huang",
-    role: "PhD Student",
-    affiliation: "UNC Chapel Hill",
-    photo: "images/team/mosha.jpg",
-    aliases: ["Mosha Huang", "Andy Huang"],
-  },
-  {
     name: "Titus Spielvogel",
     role: "Research Assistant",
     affiliation: "UNC Chapel Hill",
